@@ -4,6 +4,48 @@ import "./App.css";
 import Article from "./components/Article/Article";
 
 function App() {
+  const articles = [
+    {
+      title: "ساخت اولین پروژه رزومه‌ای با پایتون: قدم‌به‌قدم تا موفقیت",
+      author: "سعیدی‌راد",
+      img: "/images/clay-banks-cReV-cbE2L4-unsplash.jpg",
+    },
+    {
+      title: "ساخت اولین پروژه رزومه‌ای با React: قدم‌به‌قدم تا موفقیت",
+      author: "قدیر یلمه",
+      img: "/images/snowy.jpg",
+    },
+    {
+      title: "توسعه کامپوننت های اصولی برای React",
+      author: "سعیدی‌راد",
+      img: "/images/clay-banks-cReV-cbE2L4-unsplash.jpg",
+    },
+    {
+      title: "5 نکته مهم و تجربی برای React",
+      author: "عبادی",
+      img: "/images/snowy.jpg",
+    },
+    {
+      title: "برنامه نویسی در عصر هوش مصنوعی",
+      author: "خندقی",
+      img: "/images/clay-banks-cReV-cbE2L4-unsplash.jpg",
+    },
+    {
+      title: "پرسونال برندینگ برای برنامه نویسان",
+      author: "سعیدی‌راد",
+      img: "/images/snowy.jpg",
+    },
+    {
+      title: "ساخت وبلاگ ساده با جاوا اسکریپت",
+      author: "سعیدی‌راد",
+      img: "/images/clay-banks-cReV-cbE2L4-unsplash.jpg",
+    },
+    {
+      title: "شبکه سازی حرفه‌ای برای برنامه نویسان",
+      author: "عبادی",
+      img: "/images/snowy.jpg",
+    },
+  ];
   return (
     <div>
       <Header />
@@ -42,38 +84,14 @@ function App() {
           </div>
 
           <div id="items" className="container">
-            <Article
-              author="رشیدی"
-              title="ساخت اولین پروژه رزومه‌ای با پایتون: قدم‌به‌قدم تا موفقیت"
-            />
-            <Article
-              author="همتی"
-              title="ساخت اولین پروژه رزومه‌ای با React: قدم‌به‌قدم تا موفقیت"
-            />
-            <Article
-              author="باقالی"
-              title="ساخت اولین پروژه رزومه‌ای با Python: قدم‌به‌قدم تا موفقیت"
-            />
-            <Article
-              author="محمدی"
-              title="ساخت اولین پروژه رزومه‌ای با C#: قدم‌به‌قدم تا موفقیت"
-            />
-            <Article
-              author="پاشا"
-              title="ساخت اولین پروژه رزومه‌ای با GoLang: قدم‌به‌قدم تا موفقیت"
-            />
-            <Article
-              author="میرزایی"
-              title="ساخت اولین پروژه رزومه‌ای با Swift: قدم‌به‌قدم تا موفقیت"
-            />
-            <Article
-              author="همایون فر"
-              title="ساخت اولین پروژه رزومه‌ای با Catelin: قدم‌به‌قدم تا موفقیت"
-            />
-            <Article
-              author="گلی"
-              title="ساخت اولین پروژه رزومه‌ای با AI: قدم‌به‌قدم تا موفقیت"
-            />
+            <Article {...articles[0]} />
+            <Article {...articles[1]} />
+            <Article {...articles[2]} />
+            <Article {...articles[3]} />
+            <Article {...articles[4]} />
+            <Article {...articles[5]} />
+            <Article {...articles[6]} />
+            <Article {...articles[7]} />
           </div>
         </section>
       </main>

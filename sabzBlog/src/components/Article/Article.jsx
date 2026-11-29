@@ -1,16 +1,11 @@
-function Article(props) {
-  console.log(props);
-
+function Article({ title, author, img }) {
   return (
     <article className="article-card">
       <header>
-        <img
-          src="./public/images/clay-banks-cReV-cbE2L4-unsplash.jpg"
-          alt="Article Img"
-        />
+        <img src={img} alt="Article Img" />
       </header>
       <main className="article-body">
-        <h4 className="article-title">{props.title}</h4>
+        <h4 className="article-title">{title}</h4>
         <p className="article-caption">
           در این مقاله، به‌صورت گام‌به‌گام یاد می‌گیرید چطور یک پروژه ساده اما
           حرفه‌ای با پایتون بسازید که رزومه برنامه‌نویسی‌تون رو تقویت کنه. از
@@ -24,7 +19,7 @@ function Article(props) {
           <div className="author-label flex items-center gap-1">
             <i className="fa-solid fa-user"></i>
             <span> نویسنده: </span>
-            <span className="author-name">{props.author}</span>
+            <span className="author-name">{author}</span>
           </div>
         </div>
         <div>
