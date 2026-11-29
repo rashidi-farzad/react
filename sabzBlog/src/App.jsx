@@ -9,41 +9,49 @@ function App() {
       title: "ساخت اولین پروژه رزومه‌ای با پایتون: قدم‌به‌قدم تا موفقیت",
       author: "سعیدی‌راد",
       img: "/images/clay-banks-cReV-cbE2L4-unsplash.jpg",
+      price: 0,
     },
     {
       title: "ساخت اولین پروژه رزومه‌ای با React: قدم‌به‌قدم تا موفقیت",
       author: "قدیر یلمه",
       img: "/images/snowy.jpg",
+      price: 0,
     },
     {
       title: "توسعه کامپوننت های اصولی برای React",
       author: "سعیدی‌راد",
       img: "/images/clay-banks-cReV-cbE2L4-unsplash.jpg",
+      price: 25_000,
     },
     {
       title: "5 نکته مهم و تجربی برای React",
       author: "عبادی",
       img: "/images/snowy.jpg",
+      price: 32_000,
     },
     {
       title: "برنامه نویسی در عصر هوش مصنوعی",
       author: "خندقی",
       img: "/images/clay-banks-cReV-cbE2L4-unsplash.jpg",
+      price: 85_000,
     },
     {
       title: "پرسونال برندینگ برای برنامه نویسان",
       author: "سعیدی‌راد",
       img: "/images/snowy.jpg",
+      price: 0,
     },
     {
       title: "ساخت وبلاگ ساده با جاوا اسکریپت",
       author: "سعیدی‌راد",
       img: "/images/clay-banks-cReV-cbE2L4-unsplash.jpg",
+      price: 36_000,
     },
     {
       title: "شبکه سازی حرفه‌ای برای برنامه نویسان",
       author: "عبادی",
       img: "/images/snowy.jpg",
+      price: 145_000,
     },
   ];
   return (

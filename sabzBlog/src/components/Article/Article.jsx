@@ -1,4 +1,4 @@
-function Article({ title, author, img }) {
+function Article({ title, author, img, price }) {
   return (
     <article className="article-card">
       <header>
@@ -25,7 +25,7 @@ function Article({ title, author, img }) {
         <div>
           <div className="published-date flex items-center gap-2">
             <i className="fa-solid fa-calendar"></i>
-            <span> 28 اسفند 1404 </span>
+            <span>{price ? `${price.toLocaleString()} تومان` : "رایگان"}</span>
           </div>
         </div>
       </footer>
