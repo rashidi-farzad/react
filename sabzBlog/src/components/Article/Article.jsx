@@ -1,11 +1,20 @@
-function Article({ title, author, img, price }) {
+function Article({ id, title, author, img, price, onRemove }) {
+  console.log(onRemove);
+
+  const clickHandler = (id) => {
+    alert(`عنوان مقاله : ${title}`);
+    console.log(id);
+  };
+
   return (
     <article className="article-card">
       <header>
         <img src={img} alt="Article Img" />
       </header>
       <main className="article-body">
-        <h4 className="article-title">{title}</h4>
+        <h4 className="article-title" onClick={() => onRemove(id)}>
+          {title}
+        </h4>
         <p className="article-caption">
           در این مقاله، به‌صورت گام‌به‌گام یاد می‌گیرید چطور یک پروژه ساده اما
           حرفه‌ای با پایتون بسازید که رزومه برنامه‌نویسی‌تون رو تقویت کنه. از

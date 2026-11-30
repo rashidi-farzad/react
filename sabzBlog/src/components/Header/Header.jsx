@@ -1,6 +1,6 @@
 import "./Header.css";
 
-function Header() {
+function Header({ hasPlan }) {
   return (
     <header className="client-header container">
       <div className="flex items-center gap-4">
@@ -18,7 +18,7 @@ function Header() {
         </a>
       </div>
       <div className="header-btns flex items-center gap-2">
-        <button className="btn primary-btn">خرید اشتراک</button>
+        {hasPlan && <button className="btn primary-btn">خرید اشتراک</button>}
         <button className="btn secondary-btn">ورود یا ثبت‌نام</button>
       </div>
     </header>
