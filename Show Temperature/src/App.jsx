@@ -1,7 +1,17 @@
 import { useState } from "react";
 import "./App.css";
+import Button from "./components/Button/Button";
 function App() {
   const [count, setCount] = useState(34);
+
+  const decreaseTemp = () => {
+    setCount(count - 1);
+  };
+
+  const increaseTemp = () => {
+    setCount(count + 1);
+  };
+
   return (
     <div>
       <section id="wrapper" className={count > 20 ? "too-warm" : "too-cold"}>
@@ -9,12 +19,12 @@ function App() {
         <main id="main" className="">
           <p id="temp">{count}C</p>
           <div id="buttons">
-            <button id="decrease" onClick={() => setCount(count - 1)}>
+            <Button id="decrease" clickHandler={decreaseTemp}>
               Decrease
-            </button>
-            <button id="increase" onClick={() => setCount(count + 1)}>
+            </Button>
+            <Button id="increase" clickHandler={increaseTemp}>
               Increase
-            </button>
+            </Button>
           </div>
         </main>
         <footer></footer>
